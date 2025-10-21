@@ -1,0 +1,2 @@
+# adip
+baru belajar
